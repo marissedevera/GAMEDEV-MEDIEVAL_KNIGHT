@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://hjxbjfmijhx3"]
 
+[ext_resource type="Script" uid="uid://0bhejkusdwye" path="res://spawner.gd" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://dleeu4yyxipmt" path="res://knight.tscn" id="42_d2t1y"]
-[ext_resource type="PackedScene" uid="uid://cjf833klyjxd2" path="res://zombie.tscn" id="43_gngh3"]
 
 [node name="Main" type="Node2D" unique_id=434828559]
 
 [node name="Player" parent="." unique_id=293777817 instance=ExtResource("42_d2t1y")]
 position = Vector2(576, 324)
 
-[node name="Zombie" parent="." unique_id=54717866 instance=ExtResource("43_gngh3")]
-position = Vector2(200, 150)
+[node name="Spawner" type="Node" parent="." unique_id=510290929]
+script = ExtResource("2_0xm2m")

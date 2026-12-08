@@ -203,3 +203,5 @@ position = Vector2(-5, 5)
 shape = SubResource("CapsuleShape2D_t7gg0")
 
 [node name="Main" type="Node2D" parent="." unique_id=1316343321]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=471796639]
