@@ -1,0 +1,205 @@
+[gd_scene format=3 uid="uid://dleeu4yyxipmt"]
+
+[ext_resource type="Texture2D" uid="uid://dynd235bqwav4" path="res://sprites-magic knight/Attack (1).png" id="1_b28jt"]
+[ext_resource type="Texture2D" uid="uid://b26wwaya71r2o" path="res://sprites-magic knight/Attack (2).png" id="2_gvm6a"]
+[ext_resource type="Texture2D" uid="uid://ubq0srqkr02v" path="res://sprites-magic knight/Attack (3).png" id="3_c3am5"]
+[ext_resource type="Texture2D" uid="uid://cun5bu3nv2xua" path="res://sprites-magic knight/Attack (4).png" id="4_16cce"]
+[ext_resource type="Texture2D" uid="uid://mqdf1s8sv5mj" path="res://sprites-magic knight/Attack (5).png" id="5_rncle"]
+[ext_resource type="Texture2D" uid="uid://dmdrrq6t8h18e" path="res://sprites-magic knight/Attack (6).png" id="6_dtlbj"]
+[ext_resource type="Texture2D" uid="uid://cvpjus0derc10" path="res://sprites-magic knight/Attack (7).png" id="7_nylb6"]
+[ext_resource type="Texture2D" uid="uid://dku0gytt065us" path="res://sprites-magic knight/Attack (8).png" id="8_dfo06"]
+[ext_resource type="Texture2D" uid="uid://bpf0yct2g74ug" path="res://sprites-magic knight/Attack (9).png" id="9_n7dus"]
+[ext_resource type="Texture2D" uid="uid://c1cyw7ush1x2y" path="res://sprites-magic knight/Attack (10).png" id="10_gtkwa"]
+[ext_resource type="Texture2D" uid="uid://dn5h2hjpvsrmh" path="res://sprites-magic knight/Dead (1).png" id="11_5xyog"]
+[ext_resource type="Texture2D" uid="uid://efpaknfkgxq" path="res://sprites-magic knight/Dead (2).png" id="12_1jfgb"]
+[ext_resource type="Texture2D" uid="uid://ci6k28gea1icw" path="res://sprites-magic knight/Dead (3).png" id="13_o6xid"]
+[ext_resource type="Texture2D" uid="uid://o1xv1lbwjxxg" path="res://sprites-magic knight/Dead (4).png" id="14_04k31"]
+[ext_resource type="Texture2D" uid="uid://dt2hfts08vm6k" path="res://sprites-magic knight/Dead (5).png" id="15_lcwid"]
+[ext_resource type="Texture2D" uid="uid://sqtquv4xicfc" path="res://sprites-magic knight/Dead (6).png" id="16_6yfdt"]
+[ext_resource type="Texture2D" uid="uid://c5jxbaygg5ekf" path="res://sprites-magic knight/Dead (7).png" id="17_mxqa7"]
+[ext_resource type="Texture2D" uid="uid://bjxomv87fixcr" path="res://sprites-magic knight/Dead (8).png" id="18_ky5hk"]
+[ext_resource type="Texture2D" uid="uid://bm45dod1ddryq" path="res://sprites-magic knight/Dead (9).png" id="19_v6r0o"]
+[ext_resource type="Texture2D" uid="uid://dbivds110onyo" path="res://sprites-magic knight/Dead (10).png" id="20_imgwj"]
+[ext_resource type="Texture2D" uid="uid://crygsq4olxbv" path="res://sprites-magic knight/Idle (1).png" id="21_p8ax8"]
+[ext_resource type="Texture2D" uid="uid://eviu7uvevrf3" path="res://sprites-magic knight/Idle (2).png" id="22_gxtt7"]
+[ext_resource type="Texture2D" uid="uid://drmjrhe01im08" path="res://sprites-magic knight/Idle (3).png" id="23_2oa34"]
+[ext_resource type="Texture2D" uid="uid://q2m66b14blib" path="res://sprites-magic knight/Idle (4).png" id="24_v58so"]
+[ext_resource type="Texture2D" uid="uid://cjogry1u2invt" path="res://sprites-magic knight/Idle (5).png" id="25_v7tiw"]
+[ext_resource type="Texture2D" uid="uid://bgkspn23610sl" path="res://sprites-magic knight/Idle (6).png" id="26_t6bof"]
+[ext_resource type="Texture2D" uid="uid://bhi8w0g1qihwb" path="res://sprites-magic knight/Idle (7).png" id="27_4h3kk"]
+[ext_resource type="Texture2D" uid="uid://c7sehaqrfu4pi" path="res://sprites-magic knight/Idle (8).png" id="28_0nfmm"]
+[ext_resource type="Texture2D" uid="uid://l1s0fh0p3c5h" path="res://sprites-magic knight/Idle (9).png" id="29_dkfnp"]
+[ext_resource type="Texture2D" uid="uid://cmkljwtj3no6x" path="res://sprites-magic knight/Idle (10).png" id="30_krojx"]
+[ext_resource type="Texture2D" uid="uid://reu6pj70oqxw" path="res://sprites-magic knight/Walk (1).png" id="31_yhpty"]
+[ext_resource type="Texture2D" uid="uid://c2xnwbjyfmmo7" path="res://sprites-magic knight/Walk (2).png" id="32_6138p"]
+[ext_resource type="Texture2D" uid="uid://can7tl7y0524n" path="res://sprites-magic knight/Walk (3).png" id="33_5hnm1"]
+[ext_resource type="Texture2D" uid="uid://dwl58h3lu50he" path="res://sprites-magic knight/Walk (4).png" id="34_pykae"]
+[ext_resource type="Texture2D" uid="uid://dr5u2iwro6g3b" path="res://sprites-magic knight/Walk (5).png" id="35_jceut"]
+[ext_resource type="Texture2D" uid="uid://bnjc3t0i0fc0" path="res://sprites-magic knight/Walk (6).png" id="36_jcaa1"]
+[ext_resource type="Texture2D" uid="uid://cqj0whxa2j6mc" path="res://sprites-magic knight/Walk (7).png" id="37_jjeih"]
+[ext_resource type="Texture2D" uid="uid://bte1kstqedt5i" path="res://sprites-magic knight/Walk (8).png" id="38_ccaae"]
+[ext_resource type="Texture2D" uid="uid://cq1wbfk4dm318" path="res://sprites-magic knight/Walk (9).png" id="39_vck8e"]
+[ext_resource type="Texture2D" uid="uid://mex2bq0xql2q" path="res://sprites-magic knight/Walk (10).png" id="40_2jec2"]
+[ext_resource type="Script" uid="uid://c4gm7455vky2r" path="res://player.gd" id="41_gvm6a"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_44rj5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_b28jt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_gvm6a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_c3am5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_16cce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rncle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dtlbj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nylb6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_dfo06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_n7dus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_gtkwa")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_5xyog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_1jfgb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_o6xid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_04k31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_lcwid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6yfdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_mxqa7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ky5hk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_v6r0o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_imgwj")
+}],
+"loop": 0,
+"name": &"dead",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_p8ax8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_gxtt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_2oa34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_v58so")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_v7tiw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_t6bof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_4h3kk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_0nfmm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_dkfnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_krojx")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_yhpty")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_6138p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_5hnm1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_pykae")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_jceut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_jcaa1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_jjeih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ccaae")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_vck8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_2jec2")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_t7gg0"]
+radius = 15.0
+height = 120.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1231079280]
+motion_mode = 1
+script = ExtResource("41_gvm6a")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1455388277]
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_44rj5")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=908641255]
+position = Vector2(-5, 5)
+shape = SubResource("CapsuleShape2D_t7gg0")
+
+[node name="Main" type="Node2D" parent="." unique_id=1316343321]

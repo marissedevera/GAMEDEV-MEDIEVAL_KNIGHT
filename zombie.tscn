@@ -1,0 +1,225 @@
+[gd_scene format=3 uid="uid://cjf833klyjxd2"]
+
+[ext_resource type="Texture2D" uid="uid://bb0xt1yxjxoxi" path="res://sprites zombies/Attack (1).png" id="1_uiaus"]
+[ext_resource type="Texture2D" uid="uid://cf7tcd6fmpb1a" path="res://sprites zombies/Attack (2).png" id="2_ogcpr"]
+[ext_resource type="Texture2D" uid="uid://028ngn3k884s" path="res://sprites zombies/Attack (3).png" id="3_i82o5"]
+[ext_resource type="Texture2D" uid="uid://c4ivcmonkopdi" path="res://sprites zombies/Attack (4).png" id="4_jw3ev"]
+[ext_resource type="Texture2D" uid="uid://q16epugjd5vx" path="res://sprites zombies/Attack (5).png" id="5_x4h2d"]
+[ext_resource type="Texture2D" uid="uid://v4j4ffxjg5x5" path="res://sprites zombies/Attack (6).png" id="6_pub2r"]
+[ext_resource type="Texture2D" uid="uid://bw76mrirpk528" path="res://sprites zombies/Attack (7).png" id="7_dcb2u"]
+[ext_resource type="Texture2D" uid="uid://b4pwxi3lr71dx" path="res://sprites zombies/Attack (8).png" id="8_5vm0g"]
+[ext_resource type="Texture2D" uid="uid://daev1naimtlp8" path="res://sprites zombies/Dead (1).png" id="10_t3gwa"]
+[ext_resource type="Texture2D" uid="uid://bipsipqjp71w" path="res://sprites zombies/Dead (2).png" id="11_jsthx"]
+[ext_resource type="Texture2D" uid="uid://dvwq8ynmdjwne" path="res://sprites zombies/Dead (3).png" id="12_32baa"]
+[ext_resource type="Texture2D" uid="uid://3gbjhjdb7u2b" path="res://sprites zombies/Dead (4).png" id="13_itc3t"]
+[ext_resource type="Texture2D" uid="uid://33sflh0vv5ft" path="res://sprites zombies/Dead (5).png" id="14_4bvgc"]
+[ext_resource type="Texture2D" uid="uid://bfnmpbgbe5h5g" path="res://sprites zombies/Dead (6).png" id="15_d1bwb"]
+[ext_resource type="Texture2D" uid="uid://7evhfraax8gy" path="res://sprites zombies/Dead (7).png" id="16_6kmeg"]
+[ext_resource type="Texture2D" uid="uid://bolpxain1kfic" path="res://sprites zombies/Dead (8).png" id="17_q32ci"]
+[ext_resource type="Texture2D" uid="uid://b1axvjrmu3wv7" path="res://sprites zombies/Dead (9).png" id="18_6bb4v"]
+[ext_resource type="Texture2D" uid="uid://crraafsbh0qqq" path="res://sprites zombies/Dead (10).png" id="19_01ax0"]
+[ext_resource type="Texture2D" uid="uid://cw7q8wwalux85" path="res://sprites zombies/Dead (11).png" id="20_q3c8e"]
+[ext_resource type="Texture2D" uid="uid://bqxrydojqwriw" path="res://sprites zombies/Dead (12).png" id="21_5qgrt"]
+[ext_resource type="Texture2D" uid="uid://c7kukiktgexlu" path="res://sprites zombies/Idle (1).png" id="22_retnx"]
+[ext_resource type="Texture2D" uid="uid://b5jw7p54g7uhl" path="res://sprites zombies/Idle (2).png" id="23_tfwln"]
+[ext_resource type="Texture2D" uid="uid://b1eb7yda11jup" path="res://sprites zombies/Idle (3).png" id="24_1ywrx"]
+[ext_resource type="Texture2D" uid="uid://dlmim276i0vsy" path="res://sprites zombies/Idle (4).png" id="25_edxif"]
+[ext_resource type="Texture2D" uid="uid://doobyltsielb3" path="res://sprites zombies/Idle (5).png" id="26_erhyi"]
+[ext_resource type="Texture2D" uid="uid://dpjhhqyfw4gm0" path="res://sprites zombies/Idle (6).png" id="27_tbwuu"]
+[ext_resource type="Texture2D" uid="uid://ccn423l13y2qs" path="res://sprites zombies/Idle (7).png" id="28_s8m32"]
+[ext_resource type="Texture2D" uid="uid://bmyo6vgn11qqu" path="res://sprites zombies/Idle (8).png" id="29_nhxi7"]
+[ext_resource type="Texture2D" uid="uid://dg3edg462ebui" path="res://sprites zombies/Idle (9).png" id="30_hbhvj"]
+[ext_resource type="Texture2D" uid="uid://c611eicqvgh4t" path="res://sprites zombies/Idle (10).png" id="31_bqmt3"]
+[ext_resource type="Texture2D" uid="uid://d0gawvrwnrndd" path="res://sprites zombies/Idle (11).png" id="32_rumlo"]
+[ext_resource type="Texture2D" uid="uid://ctlmc4f3csvyk" path="res://sprites zombies/Idle (12).png" id="33_4u8tw"]
+[ext_resource type="Texture2D" uid="uid://ckle62je4scil" path="res://sprites zombies/Idle (13).png" id="34_gw5q1"]
+[ext_resource type="Texture2D" uid="uid://t8inwy1hredj" path="res://sprites zombies/Idle (14).png" id="35_7ucg3"]
+[ext_resource type="Texture2D" uid="uid://dc27wdtrhweas" path="res://sprites zombies/Idle (15).png" id="36_5thj4"]
+[ext_resource type="Texture2D" uid="uid://btx43wcqh1yeg" path="res://sprites zombies/Walk (1).png" id="37_waie7"]
+[ext_resource type="Texture2D" uid="uid://d3kbdraoxd5yf" path="res://sprites zombies/Walk (2).png" id="38_175ro"]
+[ext_resource type="Texture2D" uid="uid://cqn0jl28p2ib7" path="res://sprites zombies/Walk (3).png" id="39_fmatw"]
+[ext_resource type="Texture2D" uid="uid://dn02ef2uaen5f" path="res://sprites zombies/Walk (4).png" id="40_8hmbq"]
+[ext_resource type="Texture2D" uid="uid://c147rhfq70uhs" path="res://sprites zombies/Walk (5).png" id="41_nuiym"]
+[ext_resource type="Texture2D" uid="uid://c6d8ku4rc4fpr" path="res://sprites zombies/Walk (6).png" id="42_hf7t7"]
+[ext_resource type="Texture2D" uid="uid://b4oday7lad6ql" path="res://sprites zombies/Walk (7).png" id="43_2rj41"]
+[ext_resource type="Texture2D" uid="uid://ceshi6huictwf" path="res://sprites zombies/Walk (8).png" id="44_cc8on"]
+[ext_resource type="Texture2D" uid="uid://cauvaes2syc88" path="res://sprites zombies/Walk (9).png" id="45_k4m7v"]
+[ext_resource type="Texture2D" uid="uid://fnkjwgxamcj0" path="res://sprites zombies/Walk (10).png" id="46_agjx0"]
+[ext_resource type="Script" uid="uid://byshefvmumb4s" path="res://zombie.gd" id="47_t3gwa"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t7gg0"]
+resource_local_to_scene = true
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uiaus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ogcpr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_i82o5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jw3ev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_x4h2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_pub2r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_dcb2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5vm0g")
+}],
+"loop": 2,
+"name": &"attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_t3gwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_jsthx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_32baa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_itc3t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4bvgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_d1bwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6kmeg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_q32ci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6bb4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_01ax0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_q3c8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_5qgrt")
+}],
+"loop": 2,
+"name": &"dead",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_retnx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tfwln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_1ywrx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_edxif")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_erhyi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_tbwuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_s8m32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_nhxi7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_hbhvj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_bqmt3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_rumlo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_4u8tw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_gw5q1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_7ucg3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_5thj4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_waie7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_175ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_fmatw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_8hmbq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_nuiym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_hf7t7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_2rj41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_cc8on")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_k4m7v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_agjx0")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_t7gg0"]
+radius = 15.0
+height = 70.0
+
+[node name="Zombie" type="CharacterBody2D" unique_id=54717866]
+position = Vector2(576, 324)
+motion_mode = 1
+script = ExtResource("47_t3gwa")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1751229153]
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_t7gg0")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1960375833]
+position = Vector2(-20, 35)
+shape = SubResource("CapsuleShape2D_t7gg0")
